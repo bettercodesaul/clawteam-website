@@ -1,0 +1,13 @@
+{
+  "name": "clawteam-website",
+  "version": "1.0.0",
+  "description": "ClawTeam static website hosted on GitHub Pages",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npx serve ."
+  },
+  "keywords": ["static-site", "github-pages"],
+  "author": "ClawTeam",
+  "license": "MIT"
+}
