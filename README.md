@@ -58,9 +58,28 @@ build.js           # Static site generator (run to regenerate HTML)
 
 ## Deployment
 
+### GitHub Pages (Recommended)
+
+This project includes a GitHub Actions workflow for automated deployment:
+
+1. Push to GitHub:
+   ```bash
+   git remote add origin https://github.com/clawteam/clawteam-website.git
+   git push -u origin main
+   ```
+
+2. Enable GitHub Pages:
+   - Go to repository Settings → Pages
+   - Under "Build and deployment", source should be "GitHub Actions"
+   - The workflow will automatically deploy on every push to `main`
+
+3. Your site will be live at: `https://clawteam.github.io/clawteam-website/`
+
+### Alternative Hosting
+
 Since this is a static site with no database:
 
-- Deploy to any static hosting (Netlify, Vercel, GitHub Pages, S3)
+- Deploy to any static hosting (Netlify, Vercel, S3)
 - No server-side runtime required
 - No environment variables needed
 - No database migrations or connections
